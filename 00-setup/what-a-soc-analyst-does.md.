@@ -1,0 +1,19 @@
+# What a SOC analyst does
+
+## What it is
+A SOC (Security Operations Center) analyst monitors security alerts,
+investigates them, and decides whether each one is a real attack.
+
+## Why it matters for security
+Attacks are caught early, before they cause damage.
+
+## How attackers abuse it
+Attackers hope alerts get missed or ignored when there are too many.
+
+## How defenders see it
+- Monitoring: watch alerts from the SIEM and EDR tools
+- Triage: true positive, false positive, or benign true positive
+- Enrichment: check IP reputation (AbuseIPDB, VirusTotal) and location
+  (e.g. impossible travel)
+- Escalation: send real threats to senior analysts / incident response
+- Documentation: write ticket notes for every alert
